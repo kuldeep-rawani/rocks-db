@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+build/
+dist/
+/LOCK
+/MANIFEST.json
+/wal.log
+/sst-*.sst
+/wal.rewrite
+/MANIFEST.tmp
+/rocks-db-demo/
+*.sst.tmp
